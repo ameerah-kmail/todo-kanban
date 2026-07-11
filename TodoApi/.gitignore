@@ -1,0 +1,22 @@
+# Build outputs
+bin/
+obj/
+
+# User settings
+*.user
+*.suo
+.vs/
+
+# Environment
+appsettings.Development.json
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Uploads
+wwwroot/uploads/
+
+# Packages
+packages/
